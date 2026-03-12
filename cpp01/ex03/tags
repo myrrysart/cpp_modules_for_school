@@ -1,0 +1,53 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/home/jyniemit/projects/cpp-modules/cpp01/ex03/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+$(NAME)	Makefile	/^$(NAME): $(OBJS)$/;"	t
+%.o	Makefile	/^%.o: %.cpp$/;"	t
+CXX	Makefile	/^CXX=c++$/;"	m
+DEBUG	Makefile	/^DEBUG= -ggdb -DDEBUG$/;"	m
+DEBUG_LOG	Weapon.hpp	/^# define DEBUG_LOG(/;"	d
+HEADERS	Makefile	/^HEADERS= \\$/;"	m
+HUMANA_HPP	HumanA.hpp	/^# define HUMANA_HPP$/;"	d
+HUMANB_HPP	HumanB.hpp	/^# define HUMANB_HPP$/;"	d
+HumanA	HumanA.cpp	/^HumanA::HumanA(std::string new_name, Weapon& held_weapon) $/;"	f	class:HumanA
+HumanA	HumanA.hpp	/^class HumanA$/;"	c
+HumanB	HumanB.cpp	/^HumanB::HumanB(std::string init_name) : name(init_name), weapon(NULL)$/;"	f	class:HumanB
+HumanB	HumanB.hpp	/^class HumanB$/;"	c
+NAME	Makefile	/^NAME=unnecessary_violence$/;"	m
+OBJS	Makefile	/^OBJS=$(SRCS:.cpp=.o)$/;"	m
+SRCS	Makefile	/^SRCS= \\$/;"	m
+WEAPON_HPP	Weapon.hpp	/^# define WEAPON_HPP$/;"	d
+Weapon	Weapon.cpp	/^Weapon::Weapon(std::string weapon_type) : type(weapon_type)$/;"	f	class:Weapon
+Weapon	Weapon.hpp	/^class Weapon$/;"	c
+all	Makefile	/^all: $(NAME)$/;"	t
+attack	HumanA.cpp	/^void HumanA::attack()$/;"	f	class:HumanA	typeref:typename:void
+attack	HumanB.cpp	/^void HumanB::attack()$/;"	f	class:HumanB	typeref:typename:void
+clean	Makefile	/^clean:$/;"	t
+debug	Makefile	/^debug: CFLAGS+=$(DEBUG)$/;"	t
+debug	Makefile	/^debug: fclean all$/;"	t
+fclean	Makefile	/^fclean: clean$/;"	t
+getName	HumanA.cpp	/^std::string HumanA::getName()$/;"	f	class:HumanA	typeref:typename:std::string
+getName	HumanB.cpp	/^std::string const HumanB::getName() const$/;"	f	class:HumanB	typeref:typename:std::string const
+getType	Weapon.cpp	/^const std::string Weapon::getType() const { return this->type; }$/;"	f	class:Weapon	typeref:typename:const std::string
+getWeapon	HumanA.cpp	/^std::string HumanA::getWeapon()$/;"	f	class:HumanA	typeref:typename:std::string
+getWeapon	HumanB.cpp	/^Weapon HumanB::getWeapon()$/;"	f	class:HumanB	typeref:typename:Weapon
+main	main.cpp	/^int	main(void)$/;"	f	typeref:typename:int
+name	HumanA.hpp	/^		std::string name;$/;"	m	class:HumanA	typeref:typename:std::string
+name	HumanB.hpp	/^		std::string	name;$/;"	m	class:HumanB	typeref:typename:std::string
+re	Makefile	/^re: fclean$/;"	t
+setType	Weapon.cpp	/^void Weapon::setType(std::string new_type) $/;"	f	class:Weapon	typeref:typename:void
+setWeapon	HumanB.cpp	/^void HumanB::setWeapon(Weapon& new_weapon)$/;"	f	class:HumanB	typeref:typename:void
+type	Weapon.hpp	/^		std::string type;$/;"	m	class:Weapon	typeref:typename:std::string
+weapon	HumanA.hpp	/^		Weapon& weapon;$/;"	m	class:HumanA	typeref:typename:Weapon &
+weapon	HumanB.hpp	/^		Weapon*		weapon;$/;"	m	class:HumanB	typeref:typename:Weapon *
+~HumanA	HumanA.cpp	/^HumanA::~HumanA(){ DEBUG_LOG("Destroyed HumanA: " << this->name); }$/;"	f	class:HumanA
+~HumanB	HumanB.cpp	/^HumanB::~HumanB()$/;"	f	class:HumanB
+~Weapon	Weapon.cpp	/^Weapon::~Weapon()$/;"	f	class:Weapon
